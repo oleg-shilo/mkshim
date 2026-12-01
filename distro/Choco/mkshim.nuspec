@@ -11,7 +11,7 @@
         <packageSourceUrl>https://github.com/oleg-shilo/mkshim</packageSourceUrl>
         <bugTrackerUrl>https://github.com/oleg-shilo/mkshim/issues</bugTrackerUrl>
         <docsUrl>https://github.com/oleg-shilo/mkshim</docsUrl>
-        <iconUrl>https://cdn.statically.io/img/raw.githubusercontent.com/oleg-shilo/mkshim/master/src/images/app.png</iconUrl>
+        <iconUrl>https://cdn.jsdelivr.net/gh/oleg-shilo/mkshim@master/src/images/app.png</iconUrl>
         <requireLicenseAcceptance>false</requireLicenseAcceptance>
         <description>MkShim is a simple application for creating shims on Windows. </description>
         <summary>GMkShim</summary>
